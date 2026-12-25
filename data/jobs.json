@@ -1188,17 +1188,6 @@
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/5894"
   },
   {
-    "company": "FanDuel",
-    "title": "Senior Software Engineer, Front-End",
-    "location": "Edinburgh, Scotland, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-02T10:56:06Z",
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406605"
-  },
-  {
     "company": "Landmark Information Group",
     "title": "Business Analyst - FTC",
     "location": "Remote (UK)",
@@ -1560,6 +1549,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-16T13:48:27Z",
     "apply_url": "https://teamcreation.teamtailor.com/jobs/8748737-product-data-analyst"
+  },
+  {
+    "company": "Basecamp Research",
+    "title": "Software Engineer, Research Platform",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-11-16T13:47:32Z",
+    "apply_url": "https://jobs.ashbyhq.com/basecamp-research/259e36df-4692-47a0-a2c0-8cab81a267c0/application"
   },
   {
     "company": "CACI Ltd",
@@ -2024,17 +2024,6 @@
     "apply_url": "https://apply.workable.com/j/2159A84BF0"
   },
   {
-    "company": "Smarkets",
-    "title": "Senior Backend Software Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-24T14:59:11Z",
-    "apply_url": "https://jobs.ashbyhq.com/smarkets/4b43e52a-5b3d-4e33-86fe-3af2c21a5434/application"
-  },
-  {
     "company": "Native Design",
     "title": "Senior UX Designer",
     "location": "London",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": "2025-10-08T00:00:00Z",
     "apply_url": "https://atyeti.bamboohr.com/careers/699"
+  },
+  {
+    "company": "Fortray Global Services Ltd",
+    "title": "Data Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2023-12-14T15:30:49Z",
+    "apply_url": "https://fortrayglobalservices.teamtailor.com/jobs/3451434-data-analyst"
   }
 ]
