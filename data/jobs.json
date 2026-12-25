@@ -1188,17 +1188,6 @@
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/5894"
   },
   {
-    "company": "FanDuel",
-    "title": "Senior Software Engineer, Front-End",
-    "location": "Edinburgh, Scotland, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-02T10:56:06Z",
-    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406605"
-  },
-  {
     "company": "Landmark Information Group",
     "title": "Business Analyst - FTC",
     "location": "Remote (UK)",
@@ -2198,5 +2187,16 @@
     "workplace_type": "unknown",
     "posted_at": "2025-10-08T00:00:00Z",
     "apply_url": "https://atyeti.bamboohr.com/careers/699"
+  },
+  {
+    "company": "Fortray Global Services Ltd",
+    "title": "Data Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2023-12-14T15:30:49Z",
+    "apply_url": "https://fortrayglobalservices.teamtailor.com/jobs/3451434-data-analyst"
   }
 ]
