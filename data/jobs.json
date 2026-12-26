@@ -11,17 +11,6 @@
     "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
   },
   {
-    "company": "Lawhive",
-    "title": "Senior Product Designer",
-    "location": "London",
-    "country": "GB",
-    "salary": "GBP 80,000–110,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-22T13:18:07Z",
-    "apply_url": "https://jobs.ashbyhq.com/lawhive/c6130f70-6a64-4ba5-83d6-a2ba8d547bb9/application"
-  },
-  {
     "company": "Tumelo",
     "title": "Voting Data Analyst",
     "location": "Bristol, United Kingdom",
@@ -42,6 +31,17 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-08T09:59:13Z",
     "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
+  },
+  {
+    "company": "Lawhive",
+    "title": "Senior Data Analyst, Product",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 80,000–100,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-01T08:55:29Z",
+    "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
   },
   {
     "company": "Zinc Work",
@@ -603,6 +603,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T14:35:14Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101"
+  },
+  {
+    "company": "Lawhive",
+    "title": "Senior Product Designer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-22T13:18:07Z",
+    "apply_url": "https://jobs.ashbyhq.com/lawhive/c6130f70-6a64-4ba5-83d6-a2ba8d547bb9/application"
   },
   {
     "company": "Cummins",
@@ -2187,16 +2198,5 @@
     "workplace_type": "onsite",
     "posted_at": "2026-07-03T11:04:48Z",
     "apply_url": "https://jobs.ashbyhq.com/datatonic/1165b8a0-deca-400b-84ff-b4ebb241663b/application"
-  },
-  {
-    "company": "Ensono",
-    "title": "Cloud Platform Engineer (AWS)",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-06-22T14:59:49Z",
-    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4707967005"
   }
 ]
