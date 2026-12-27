@@ -1,5 +1,16 @@
 [
   {
+    "company": "Axle Energy",
+    "title": "Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 75,000–200,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T14:32:49Z",
+    "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
+  },
+  {
     "company": "Tumelo",
     "title": "Voting Data Analyst",
     "location": "Bristol, United Kingdom",
@@ -53,6 +64,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-27T23:02:40Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/nO4qKC/jobs/senior-product-designer_london_tvvyv4ew"
+  },
+  {
+    "company": "Deducta",
+    "title": "Senior Software Engineer - Backend",
+    "location": "London (London Bridge)",
+    "country": "GB",
+    "salary": "GBP 120,000/year",
+    "visa_status": "stated_yes",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-10-27T18:59:44Z",
+    "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
   },
   {
     "company": "Reedsy",
@@ -341,6 +363,17 @@
     "apply_url": "https://73strings.teamtailor.com/jobs/8942874-senior-grc-analyst"
   },
   {
+    "company": "AJ Bell",
+    "title": "Software Engineer",
+    "location": "Manchester, England, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T16:19:47Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
+  },
+  {
     "company": "Hackajob Ltd",
     "title": "Software Engineer III- Android- Personal Investing",
     "location": "South West London, London",
@@ -416,17 +449,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T11:21:31Z",
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
-  },
-  {
-    "company": "Alloyed",
-    "title": "Senior Software Engineer",
-    "location": "Kidlington, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T10:28:10Z",
-    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
   },
   {
     "company": "The Walt Disney Company",
@@ -693,17 +715,6 @@
     "apply_url": "https://southeastwater.wd103.myworkdayjobs.com/South_East_Water_Careers_site/job/Farnborough-Hampshire/XMLNAME--Fixed-term-contract--Microbiology-Analyst_JR101438-1"
   },
   {
-    "company": "University of Edinburgh",
-    "title": "Software Engineer",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14596"
-  },
-  {
     "company": "Quantexa",
     "title": "Senior Digital Product Designer",
     "location": "London",
@@ -825,17 +836,6 @@
     "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0034009"
   },
   {
-    "company": "Leonardo UK",
-    "title": "Software Engineer",
-    "location": "Newcastle upon Tyne, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0036527"
-  },
-  {
     "company": "Methods Business and Digital Technology",
     "title": "(SC cleared) BIM analyst - outside IR35",
     "location": "Bristol",
@@ -944,6 +944,28 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T11:58:56Z",
     "apply_url": "https://careers.royalmailgroup.com/gb/en/job/344925"
+  },
+  {
+    "company": "Experian",
+    "title": "Software Engineer - .NET",
+    "location": "Nottingham, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-18T11:35:03Z",
+    "apply_url": "https://jobs.smartrecruiters.com/Experian/744000167862060-software-engineer-net?oga=true"
+  },
+  {
+    "company": "Isomorphic Labs",
+    "title": "Senior Software Engineer (Data Governance), London or Lausanne",
+    "location": "Lausanne; London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T11:25:59Z",
+    "apply_url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004"
   },
   {
     "company": "Massive Rocket",
@@ -2090,17 +2112,6 @@
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
   },
   {
-    "company": "Smarkets",
-    "title": "Senior Backend Software Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-24T14:59:11Z",
-    "apply_url": "https://jobs.ashbyhq.com/smarkets/4b43e52a-5b3d-4e33-86fe-3af2c21a5434/application"
-  },
-  {
     "company": "Arondite",
     "title": "Product Designer",
     "location": "London, England, GB",
@@ -2187,16 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2026-06-19T07:51:01Z",
     "apply_url": "https://careers.legodigitalplay.com/jobs/7941208-senior-backend-engineer"
-  },
-  {
-    "company": "Diffractive Labs",
-    "title": "Research Engineer, Machine Learning",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-06-17T12:52:26Z",
-    "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
   }
 ]
