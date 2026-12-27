@@ -451,17 +451,6 @@
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
   },
   {
-    "company": "Alloyed",
-    "title": "Senior Software Engineer",
-    "location": "Kidlington, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T10:28:10Z",
-    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
-  },
-  {
     "company": "The Walt Disney Company",
     "title": "Finance Analyst",
     "location": "London, London, United Kingdom",
@@ -471,17 +460,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T09:33:51Z",
     "apply_url": "https://join.disneycareers.com/global/en/job/10166657"
-  },
-  {
-    "company": "MSX International",
-    "title": "Product Analyst - Dealer Activation Lead",
-    "location": "Basildon, England, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T08:28:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/MSXInternational/3743990017601166-product-analyst-dealer-activation-lead?oga=true"
   },
   {
     "company": "Jisc",
@@ -748,17 +726,6 @@
     "apply_url": "https://jobs.ashbyhq.com/genomics/1ed8a05e-3be0-44da-8bc2-3cad3a511132/application"
   },
   {
-    "company": "Premium Credit Limited",
-    "title": "Compliance Analyst",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T11:29:50Z",
-    "apply_url": "https://careers.premiumcredit.com/jobs/8919504-compliance-analyst"
-  },
-  {
     "company": "KOPE AI Ltd",
     "title": "Product Manager",
     "location": "GB",
@@ -966,6 +933,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T11:58:56Z",
     "apply_url": "https://careers.royalmailgroup.com/gb/en/job/344925"
+  },
+  {
+    "company": "Isomorphic Labs",
+    "title": "Senior Software Engineer (Data Governance), London or Lausanne",
+    "location": "Lausanne; London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T11:25:59Z",
+    "apply_url": "https://job-boards.greenhouse.io/isomorphiclabs/jobs/6300097004"
   },
   {
     "company": "Massive Rocket",
@@ -1417,6 +1395,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-10T16:30:12Z",
     "apply_url": "https://doctify.teamtailor.com/jobs/8869083-senior-product-manager"
+  },
+  {
+    "company": "InfoSum",
+    "title": "Security Analyst (onsite x2 weekly in Basingstoke)",
+    "location": "Basingstoke",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T10:52:13Z",
+    "apply_url": "https://www.infosum.com/company/careers?gh_jid=8970348002#OPEN"
   },
   {
     "company": "Kwalee",
@@ -2198,5 +2187,16 @@
     "workplace_type": "onsite",
     "posted_at": "2026-07-03T11:04:48Z",
     "apply_url": "https://jobs.ashbyhq.com/datatonic/1165b8a0-deca-400b-84ff-b4ebb241663b/application"
+  },
+  {
+    "company": "Ensono",
+    "title": "Cloud Platform Engineer (AWS)",
+    "location": "London, UK",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-06-22T14:59:49Z",
+    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4707967005"
   }
 ]
