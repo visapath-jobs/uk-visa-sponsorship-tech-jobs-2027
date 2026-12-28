@@ -1,14 +1,14 @@
 [
   {
-    "company": "Axle Energy",
-    "title": "Software Engineer",
-    "location": "London",
+    "company": "Guy's & St Thomas' Foundation",
+    "title": "Business and Process Analyst",
+    "location": "London, Hybrid",
     "country": "GB",
-    "salary": "GBP 75,000–200,000/year",
+    "salary": "GBP 50,000",
     "visa_status": "registry_employer",
     "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T14:32:49Z",
-    "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
+    "posted_at": "2026-12-23T17:22:38Z",
+    "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
   },
   {
     "company": "Tumelo",
@@ -20,6 +20,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-09T00:00:00Z",
     "apply_url": "https://tumelo.bamboohr.com/careers/38"
+  },
+  {
+    "company": "Infinite Lambda",
+    "title": "EMEA | Senior Data Product Owner / Business Analyst (Consulting)",
+    "location": "UK; Sofia; Hungary; Slovakia",
+    "country": "GB",
+    "salary": "EUR 4,000–8,000/month",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-08T09:59:13Z",
+    "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
   },
   {
     "company": "Lawhive",
@@ -319,6 +330,17 @@
     "apply_url": "https://unisys.wd5.myworkdayjobs.com/external/job/Milton-Keynes-Buckinghamshire-United-Kingdom/Command-Centre-Support-Analyst--Entry-Level-_REQ577233"
   },
   {
+    "company": "Xeneta",
+    "title": "Senior Product Manager",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T22:25:10Z",
+    "apply_url": "https://xeneta.pinpointhq.com/en/postings/0feeffba-cf7d-4fc2-9b2a-162529ff0799"
+  },
+  {
     "company": "Experian",
     "title": "Product Manager",
     "location": "Nottingham, gb",
@@ -352,15 +374,15 @@
     "apply_url": "https://73strings.teamtailor.com/jobs/8942874-senior-grc-analyst"
   },
   {
-    "company": "AJ Bell",
-    "title": "Software Engineer",
-    "location": "Manchester, England, gb",
+    "company": "Ravelin Technology",
+    "title": "Senior Legal Counsel (AI and data privacy)",
+    "location": "London",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T16:19:47Z",
-    "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
+    "posted_at": "2026-12-23T15:33:27Z",
+    "apply_url": "https://ravelin.pinpointhq.com/en/postings/a99dd4ca-5d18-48bf-9c29-0971029a3f1f"
   },
   {
     "company": "Hackajob Ltd",
@@ -438,17 +460,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T11:21:31Z",
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
-  },
-  {
-    "company": "Alloyed",
-    "title": "Senior Software Engineer",
-    "location": "Kidlington, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T10:28:10Z",
-    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
   },
   {
     "company": "The Walt Disney Company",
@@ -757,17 +768,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://knowledgebrief.bamboohr.com/careers/331"
-  },
-  {
-    "company": "Methods Business and Digital Technology",
-    "title": "(SC cleared) BIM analyst - outside IR35",
-    "location": "Bristol",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/03EF400931/apply"
   },
   {
     "company": "Nationwide Building Society",
@@ -1287,6 +1287,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/uvg0Ux/jobs/product-designer_london_HYPER_gb5m23Z"
   },
   {
+    "company": "Sylvera",
+    "title": "Carbon Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-11T17:11:25Z",
+    "apply_url": "https://jobs.ashbyhq.com/sylvera/c13b52bb-4162-4d30-b233-487abdb08944/application"
+  },
+  {
     "company": "LHV Bank",
     "title": "Junior EDD Analyst",
     "location": "London",
@@ -1505,6 +1516,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-03T12:57:59Z",
     "apply_url": "https://jobs.smartrecruiters.com/FrasersGroup/744000165032619-senior-payments-data-analyst?oga=true"
+  },
+  {
+    "company": "FanDuel",
+    "title": "Senior Software Engineer, Front-End",
+    "location": "Edinburgh, Scotland, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-02T10:56:06Z",
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406605"
   },
   {
     "company": "METTLER TOLEDO",
@@ -1749,17 +1771,6 @@
     "apply_url": "https://careers.thatcham.org/jobs/8681387-senior-cloud-platform-engineer"
   },
   {
-    "company": "Carwow",
-    "title": "Lead Product Designer",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-06T00:03:25Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/Qfxkzh/jobs/staff-product-designer_london_ybglb5od"
-  },
-  {
     "company": "Liberis Ltd",
     "title": "Analyst - Credit Risk",
     "location": "London, England, United Kingdom",
@@ -1868,17 +1879,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-17T00:07:31Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/n4VFga/jobs/data-analyst_gb_yschl7b2"
-  },
-  {
-    "company": "Infopro Digital Services Limited",
-    "title": "Data Analyst",
-    "location": "Ellesmere Port, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-12T09:22:21Z",
-    "apply_url": "https://apply.workable.com/j/86A49B5964"
   },
   {
     "company": "marshmallow",
@@ -2090,6 +2090,17 @@
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
   },
   {
+    "company": "Smarkets",
+    "title": "Senior Backend Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-08-24T14:59:11Z",
+    "apply_url": "https://jobs.ashbyhq.com/smarkets/4b43e52a-5b3d-4e33-86fe-3af2c21a5434/application"
+  },
+  {
     "company": "Arondite",
     "title": "Product Designer",
     "location": "London, England, GB",
@@ -2187,16 +2198,5 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-17T12:52:26Z",
     "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
-  },
-  {
-    "company": "SpAItial",
-    "title": "Machine Learning Systems & Infrastructure Engineer",
-    "location": "London; Munich",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-05-06T22:29:39Z",
-    "apply_url": "https://jobs.ashbyhq.com/spaitial/3ba04d10-3097-44f3-9058-003a747944d8/application"
   }
 ]
