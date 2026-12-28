@@ -1,5 +1,16 @@
 [
   {
+    "company": "Axle Energy",
+    "title": "Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 75,000–200,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T14:32:49Z",
+    "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
+  },
+  {
     "company": "Tumelo",
     "title": "Voting Data Analyst",
     "location": "Bristol, United Kingdom",
@@ -440,6 +451,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
   },
   {
+    "company": "Alloyed",
+    "title": "Senior Software Engineer",
+    "location": "Kidlington, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T10:28:10Z",
+    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
+  },
+  {
     "company": "The Walt Disney Company",
     "title": "Finance Analyst",
     "location": "London, London, United Kingdom",
@@ -757,17 +779,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-21T10:16:52Z",
     "apply_url": "https://jobs.smartrecruiters.com/PortsmouthHospitalsUniversityNHSTrust/744000168197004-service-desk-analyst?oga=true"
-  },
-  {
-    "company": "CACI Ltd",
-    "title": "Senior Software Engineer (National Security)",
-    "location": "Bristol, England, GB; Cheltenham, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-21T01:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3331/apply"
   },
   {
     "company": "KnowledgeBrief",
@@ -2099,17 +2110,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-09T00:00:00Z",
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
-  },
-  {
-    "company": "Smarkets",
-    "title": "Senior Backend Software Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-24T14:59:11Z",
-    "apply_url": "https://jobs.ashbyhq.com/smarkets/4b43e52a-5b3d-4e33-86fe-3af2c21a5434/application"
   },
   {
     "company": "Arondite",
