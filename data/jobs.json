@@ -11,6 +11,17 @@
     "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
   },
   {
+    "company": "Axle Energy",
+    "title": "Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 75,000–200,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-23T14:32:49Z",
+    "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
+  },
+  {
     "company": "Tumelo",
     "title": "Voting Data Analyst",
     "location": "Bristol, United Kingdom",
@@ -374,15 +385,15 @@
     "apply_url": "https://73strings.teamtailor.com/jobs/8942874-senior-grc-analyst"
   },
   {
-    "company": "Ravelin Technology",
-    "title": "Senior Legal Counsel (AI and data privacy)",
-    "location": "London",
+    "company": "AJ Bell",
+    "title": "Software Engineer",
+    "location": "Manchester, England, gb",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
     "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T15:33:27Z",
-    "apply_url": "https://ravelin.pinpointhq.com/en/postings/a99dd4ca-5d18-48bf-9c29-0971029a3f1f"
+    "posted_at": "2026-12-23T16:19:47Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
   },
   {
     "company": "Hackajob Ltd",
@@ -460,6 +471,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T11:21:31Z",
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
+  },
+  {
+    "company": "Alloyed",
+    "title": "Senior Software Engineer",
+    "location": "Kidlington, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T10:28:10Z",
+    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
   },
   {
     "company": "The Walt Disney Company",
@@ -605,17 +627,6 @@
     "apply_url": "https://jobs.ashbyhq.com/lawhive/c6130f70-6a64-4ba5-83d6-a2ba8d547bb9/application"
   },
   {
-    "company": "Cummins",
-    "title": "Senior Payroll Analyst - German Payroll",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443701"
-  },
-  {
     "company": "Harrods",
     "title": "Enterprise Service Principal Platform Engineer – Hybrid & Cloud",
     "location": "Hammersmith",
@@ -625,28 +636,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T00:00:00Z",
     "apply_url": "https://harrods.wd3.myworkdayjobs.com/Harrods_External1/job/Hammersmith/Enterprise-Services-Principal-Administrator--Cloud-_VAC-54547"
-  },
-  {
-    "company": "Medtronic",
-    "title": "Senior Software Engineer – C++ / Video Processing",
-    "location": "London, London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/London-London-United-Kingdom/Senior-Software-Engineer---C-----Video-Processing_R84130-2"
-  },
-  {
-    "company": "Microchip",
-    "title": "Graduate Embedded Software Engineer",
-    "location": "United Kingdom - Cambridge",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26"
   },
   {
     "company": "Nationwide Building Society",
@@ -671,17 +660,6 @@
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/7036"
   },
   {
-    "company": "PayPal",
-    "title": "Senior Software Engineer, Scala – Ads Tech",
-    "location": "London, County London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/London-County-London-England-United-Kingdom/Sr-Software-Engineer_R0138325-1"
-  },
-  {
     "company": "Plum Fintech",
     "title": "Staff Product Designer",
     "location": "London",
@@ -691,28 +669,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T00:00:00Z",
     "apply_url": "https://apply.workable.com/j/CEC44F78AE/apply"
-  },
-  {
-    "company": "Rolls-Royce",
-    "title": "Senior Test Automation Engineer (Software) - Submarines",
-    "location": "Derby",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://rollsroyce.wd3.myworkdayjobs.com/Contingent/job/Derby/EC-I-System-V-V-Engineer_JR6163110-1"
-  },
-  {
-    "company": "University of Edinburgh",
-    "title": "Software Engineer",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14596"
   },
   {
     "company": "Quantexa",
@@ -1298,6 +1254,17 @@
     "apply_url": "https://jobs.ashbyhq.com/sylvera/c13b52bb-4162-4d30-b233-487abdb08944/application"
   },
   {
+    "company": "Pay.UK",
+    "title": "Procurement Analyst",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T16:22:07Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/payuk/jobs/5049362101"
+  },
+  {
     "company": "LHV Bank",
     "title": "Junior EDD Analyst",
     "location": "London",
@@ -1584,17 +1551,6 @@
     "apply_url": "https://jobs.mayborngroup.com/jobs/8809049-senior-data-analyst-business-insights-analytics"
   },
   {
-    "company": "Oxford BioTherapeutics",
-    "title": "Senior Data Scientist",
-    "location": "Oxford, Oxfordshire, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-27T00:00:00Z",
-    "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
-  },
-  {
     "company": "Healthtech-1",
     "title": "Senior Product Designer",
     "location": "Stratford, East London",
@@ -1637,6 +1593,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-25T00:00:00Z",
     "apply_url": "https://career41.sapsf.com/sfcareer/jobreqcareer?jobId=6068&company=dynatracel"
+  },
+  {
+    "company": "AJ Bell",
+    "title": "Senior Software Engineer",
+    "location": "Manchester, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-23T16:26:31Z",
+    "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000163271269-senior-software-engineer?oga=true"
   },
   {
     "company": "Plentific",
@@ -1760,6 +1727,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/Aramark/3743990016814576-hr-data-analyst-?oga=true"
   },
   {
+    "company": "Massive Rocket",
+    "title": "Software Development Engineer in Test (SDET)",
+    "location": "Anywhere in UK",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-11-12T10:39:06Z",
+    "apply_url": "https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1/apply"
+  },
+  {
     "company": "Thatcham Research",
     "title": "Senior Cloud Platform Engineer",
     "location": "Thatcham, United Kingdom",
@@ -1769,6 +1747,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-06T13:48:59Z",
     "apply_url": "https://careers.thatcham.org/jobs/8681387-senior-cloud-platform-engineer"
+  },
+  {
+    "company": "Quantinuum",
+    "title": "Advanced Compiler Engineer - Quantum Software - 1044",
+    "location": "UK Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-04T16:17:28Z",
+    "apply_url": "https://jobs.eu.lever.co/quantinuum/43102ff8-2cb9-44f3-8dc9-9dc4463a8830/apply"
   },
   {
     "company": "Liberis Ltd",
@@ -1879,6 +1868,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-10-17T00:07:31Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/n4VFga/jobs/data-analyst_gb_yschl7b2"
+  },
+  {
+    "company": "Infopro Digital Services Limited",
+    "title": "Data Analyst",
+    "location": "Ellesmere Port, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-10-12T09:22:21Z",
+    "apply_url": "https://apply.workable.com/j/86A49B5964"
   },
   {
     "company": "marshmallow",
@@ -2090,17 +2090,6 @@
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
   },
   {
-    "company": "Smarkets",
-    "title": "Senior Backend Software Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-08-24T14:59:11Z",
-    "apply_url": "https://jobs.ashbyhq.com/smarkets/4b43e52a-5b3d-4e33-86fe-3af2c21a5434/application"
-  },
-  {
     "company": "Arondite",
     "title": "Product Designer",
     "location": "London, England, GB",
@@ -2198,5 +2187,16 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-06-17T12:52:26Z",
     "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
+  },
+  {
+    "company": "Transdev",
+    "title": "V.I.E Data Analyst (M/F)",
+    "location": "Harrogate, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-03-19T00:00:00Z",
+    "apply_url": "https://transdev.csod.com/ux/ats/careersite/1/home/requisition/10957?c=transdev"
   }
 ]
