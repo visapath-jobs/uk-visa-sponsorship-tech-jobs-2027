@@ -1408,17 +1408,6 @@
     "apply_url": "https://jobs.mayborngroup.com/jobs/8809049-senior-data-analyst-business-insights-analytics"
   },
   {
-    "company": "Oxford BioTherapeutics",
-    "title": "Senior Data Scientist",
-    "location": "Oxford, Oxfordshire, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-27T00:00:00Z",
-    "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
-  },
-  {
     "company": "Healthtech-1",
     "title": "Senior Product Designer",
     "location": "Stratford, East London",
@@ -1782,17 +1771,6 @@
     "apply_url": "https://apply.workable.com/j/86A49B5964"
   },
   {
-    "company": "marshmallow",
-    "title": "Data Scientist (Credit) - Car Finance",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-10-09T15:31:08Z",
-    "apply_url": "https://jobs.ashbyhq.com/marshmallow/c316bf98-6f62-43be-914b-b96f486e08ce/application"
-  },
-  {
     "company": "Wheely",
     "title": "Backend Engineer",
     "location": "London, England, United Kingdom",
@@ -2145,6 +2123,17 @@
     "apply_url": "https://apply.workable.com/j/2159A84BF0/apply"
   },
   {
+    "company": "Hiverge Ltd",
+    "title": "Machine Learning Engineer Intern",
+    "location": "Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2025-12-03T10:59:18Z",
+    "apply_url": "https://jobs.ashbyhq.com/hiverge/ea6edea4-5216-4cdc-b368-909ba91c78a3/application"
+  },
+  {
     "company": "Atyeti",
     "title": "Data Engineer",
     "location": "London, Greater London, United Kingdom",
@@ -2154,6 +2143,17 @@
     "workplace_type": "unknown",
     "posted_at": "2025-10-08T00:00:00Z",
     "apply_url": "https://atyeti.bamboohr.com/careers/699"
+  },
+  {
+    "company": "Atyeti",
+    "title": "Sr Data Engineer",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2025-09-18T00:00:00Z",
+    "apply_url": "https://atyeti.bamboohr.com/careers/695"
   },
   {
     "company": "Fortray Global Services Ltd",
