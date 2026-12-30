@@ -99,6 +99,17 @@
     "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
   },
   {
+    "company": "Reedsy",
+    "title": "Senior Product Designer - Remote Europe",
+    "location": "United Kingdom; Poland; Belgium; Spain; Germany; Italy; Netherlands; Ireland; Portugal; France",
+    "country": "GB",
+    "salary": "EUR 60,000–100,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-07-03T08:32:16Z",
+    "apply_url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937/application"
+  },
+  {
     "company": "Hackajob Ltd",
     "title": "Data Engineer",
     "location": "South West London, London",
@@ -196,17 +207,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-28T00:00:00Z",
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/5963"
-  },
-  {
-    "company": "hyperexponential",
-    "title": "Staff Product Manager",
-    "location": "London (hybrid)",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-27T20:18:57Z",
-    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/f3445f6a-cc34-46d3-bfb9-7138b5969e00/application"
   },
   {
     "company": "Vodafone",
@@ -427,28 +427,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T09:33:51Z",
     "apply_url": "https://join.disneycareers.com/global/en/job/10166657"
-  },
-  {
-    "company": "MSX International",
-    "title": "Product Analyst - Dealer Activation Lead",
-    "location": "Basildon, England, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T08:28:00Z",
-    "apply_url": "https://jobs.smartrecruiters.com/MSXInternational/3743990017601166-product-analyst-dealer-activation-lead?oga=true"
-  },
-  {
-    "company": "Jisc",
-    "title": "Support and Onboarding Analyst",
-    "location": "GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T01:00:00Z",
-    "apply_url": "https://jobs.dayforcehcm.com/en-GB/jisc/CANDIDATEPORTAL/jobs/5256/apply"
   },
   {
     "company": "Vodafone",
@@ -803,6 +781,17 @@
     "apply_url": "https://apply.workable.com/j/62B044F6E6"
   },
   {
+    "company": "Sibylline Ltd",
+    "title": "Embedded Protective Intelligence Analyst (EMEA)",
+    "location": "London, England, gb",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-17T11:49:09Z",
+    "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000167655049-embedded-protective-intelligence-analyst-emea-?oga=true"
+  },
+  {
     "company": "The Walt Disney Company",
     "title": "Associate Product Design & Development Manager",
     "location": "London, London, United Kingdom",
@@ -1109,17 +1098,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:00:00Z",
     "apply_url": "https://apply.workable.com/j/1C8319D166/apply"
-  },
-  {
-    "company": "Lendscape",
-    "title": "Product Manager/Senior Product Manager",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-12T00:13:29Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/krjnwA/jobs/product-manager-senior-product-manager_london_qjlkbfyw"
   },
   {
     "company": "hyperexponential",
@@ -2198,5 +2176,27 @@
     "workplace_type": "unknown",
     "posted_at": "2022-02-22T15:30:18Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4021726101"
+  },
+  {
+    "company": "Autotrader",
+    "title": "Principal Software Engineer, Backend - Full or Part Time",
+    "location": "Manchester",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2022-02-22T15:27:29Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4021746101"
+  },
+  {
+    "company": "Arva AI",
+    "title": "Product UI Designer",
+    "location": "London, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": null,
+    "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D120312&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29973"
   }
 ]
