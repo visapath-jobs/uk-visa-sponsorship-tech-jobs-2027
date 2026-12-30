@@ -99,17 +99,6 @@
     "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
   },
   {
-    "company": "Reedsy",
-    "title": "Senior Product Designer - Remote Europe",
-    "location": "United Kingdom; Poland; Belgium; Spain; Germany; Italy; Netherlands; Ireland; Portugal; France",
-    "country": "GB",
-    "salary": "EUR 60,000–100,000/year",
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-07-03T08:32:16Z",
-    "apply_url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937/application"
-  },
-  {
     "company": "Hackajob Ltd",
     "title": "Data Engineer",
     "location": "South West London, London",
@@ -207,6 +196,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-28T00:00:00Z",
     "apply_url": "https://dnn.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/Nationwide/job/5963"
+  },
+  {
+    "company": "hyperexponential",
+    "title": "Staff Product Manager",
+    "location": "London (hybrid)",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-27T20:18:57Z",
+    "apply_url": "https://jobs.ashbyhq.com/hyperexponential/f3445f6a-cc34-46d3-bfb9-7138b5969e00/application"
   },
   {
     "company": "Vodafone",
@@ -405,17 +405,6 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T11:21:31Z",
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
-  },
-  {
-    "company": "Alloyed",
-    "title": "Senior Software Engineer",
-    "location": "Kidlington, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T10:28:10Z",
-    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
   },
   {
     "company": "The Walt Disney Company",
@@ -2121,6 +2110,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-03-19T00:00:00Z",
     "apply_url": "https://transdev.csod.com/ux/ats/careersite/1/home/requisition/10957?c=transdev"
+  },
+  {
+    "company": "ZeroRISC",
+    "title": "Software Engineer (Cloud)",
+    "location": "London, UK",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-02-25T19:24:15Z",
+    "apply_url": "https://jobs.lever.co/zerorisc/ce57aa83-86bf-48d5-a64e-7eae0a81370e/apply"
   },
   {
     "company": "Super Payments",
