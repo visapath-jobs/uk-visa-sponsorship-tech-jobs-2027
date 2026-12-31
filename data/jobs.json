@@ -22,6 +22,17 @@
     "apply_url": "https://jobs.ashbyhq.com/axle-careers/b9c353c0-733e-45af-bdd8-13e779140a94/application"
   },
   {
+    "company": "Lawhive",
+    "title": "Senior Product Designer",
+    "location": "London",
+    "country": "GB",
+    "salary": "GBP 80,000–110,000/year",
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-22T13:18:07Z",
+    "apply_url": "https://jobs.ashbyhq.com/lawhive/c6130f70-6a64-4ba5-83d6-a2ba8d547bb9/application"
+  },
+  {
     "company": "Tumelo",
     "title": "Voting Data Analyst",
     "location": "Bristol, United Kingdom",
@@ -44,15 +55,15 @@
     "apply_url": "https://jobs.ashbyhq.com/Infinite%20Lambda/edfa76cd-92f3-44ee-84a2-7e3eba52cd93/application"
   },
   {
-    "company": "Zinc Work",
-    "title": "Product Designer",
-    "location": "London, United Kingdom",
+    "company": "Lawhive",
+    "title": "Senior Data Analyst, Product",
+    "location": "London",
     "country": "GB",
-    "salary": "GBP 59,000–72,000/year",
+    "salary": "GBP 80,000–100,000/year",
     "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-27T23:02:40Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/nO4qKC/jobs/product-designer_london_2sum472j"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-01T08:55:29Z",
+    "apply_url": "https://jobs.ashbyhq.com/lawhive/8eb5a0ba-6477-45ff-af70-d254b6dbabbe/application"
   },
   {
     "company": "Zinc Work",
@@ -88,15 +99,15 @@
     "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
   },
   {
-    "company": "Reedsy",
-    "title": "Senior Product Designer - Remote Europe",
-    "location": "United Kingdom; Poland; Belgium; Spain; Germany; Italy; Netherlands; Ireland; Portugal; France",
+    "company": "Low Carbon Contracts Company",
+    "title": "Service Analyst",
+    "location": "Birmingham, England, United Kingdom",
     "country": "GB",
-    "salary": "EUR 60,000–100,000/year",
+    "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-07-03T08:32:16Z",
-    "apply_url": "https://jobs.ashbyhq.com/reedsy/5b054faf-e032-44d2-90f4-60a6b1241937/application"
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-31T11:43:49Z",
+    "apply_url": "https://careers.lowcarboncontracts.uk/en/postings/a95729f7-b59c-447e-b4d3-48f680d9a44e"
   },
   {
     "company": "Hackajob Ltd",
@@ -339,17 +350,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T16:19:47Z",
     "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
-  },
-  {
-    "company": "Cynergy Bank",
-    "title": "Contracts Analyst",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-23T15:25:26Z",
-    "apply_url": "https://careers.cynergybank.co.uk/jobs/8941638-contracts-analyst"
   },
   {
     "company": "Too Good To Go",
@@ -1032,6 +1032,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-14T00:17:10Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/e51Gy8/jobs/data-analyst-trust_edinburgh_2ekron2z"
+  },
+  {
+    "company": "Trustpilot",
+    "title": "Senior Product Manager (Growth)",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-14T00:17:10Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/e51Gy8/jobs/senior-product-manager-growth_london_43g6ol2a"
   },
   {
     "company": "Cloudflare",
@@ -2088,17 +2099,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-03-19T00:00:00Z",
     "apply_url": "https://transdev.csod.com/ux/ats/careersite/1/home/requisition/10957?c=transdev"
-  },
-  {
-    "company": "BeyondMath",
-    "title": "Machine Learning Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-03-13T14:17:46Z",
-    "apply_url": "https://jobs.ashbyhq.com/beyondmath/3fe712b8-c4bc-4723-9fa7-a2a276d22c74/application"
   },
   {
     "company": "ZeroRISC",
