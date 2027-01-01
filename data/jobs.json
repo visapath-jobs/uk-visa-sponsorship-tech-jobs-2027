@@ -1089,17 +1089,6 @@
     "apply_url": "https://teaching-vacancies.service.gov.uk/jobs/data-analyst-creative-education-trust"
   },
   {
-    "company": "WaterAid",
-    "title": "Junior Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-14T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/1C8319D166/apply"
-  },
-  {
     "company": "Lendscape",
     "title": "Product Manager/Senior Product Manager",
     "location": "London, United Kingdom",
@@ -1661,17 +1650,6 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/risk-analyst_london"
   },
   {
-    "company": "Intropic",
-    "title": "Software Engineer",
-    "location": "London UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-11-02T14:30:08Z",
-    "apply_url": "https://jobs.lever.co/intropic/4649bd22-9d7b-4927-a367-d1a47985dc67/apply"
-  },
-  {
     "company": "Bazaarvoice",
     "title": "Senior Software Engineer (Backend) - C&C",
     "location": "Belfast",
@@ -1980,6 +1958,17 @@
     "apply_url": "https://archangelautonomy.breezy.hr/p/d72127dad1a401-robotics-software-engineer-uav"
   },
   {
+    "company": "Mutable Tactics",
+    "title": "Robotics Software Engineer",
+    "location": "Cambridge, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-09-10T10:22:29Z",
+    "apply_url": "https://mutable-tactics.breezy.hr/p/1d9eadba9156-robotics-software-engineer"
+  },
+  {
     "company": "Friend MTS",
     "title": "Applied AI Data Scientist",
     "location": "London, London, City of, United Kingdom",
@@ -2000,6 +1989,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-09T00:00:00Z",
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
+  },
+  {
+    "company": "Inforcer",
+    "title": "Software Engineer - C#",
+    "location": "Richmond",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T14:25:50Z",
+    "apply_url": "https://inforcer.teamtailor.com/jobs/8342710-software-engineer-c"
   },
   {
     "company": "Native Design",
