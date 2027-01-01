@@ -1,16 +1,5 @@
 [
   {
-    "company": "Guy's & St Thomas' Foundation",
-    "title": "Business and Process Analyst",
-    "location": "London, Hybrid",
-    "country": "GB",
-    "salary": "GBP 50,000",
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T17:22:38Z",
-    "apply_url": "https://gsttfoundation.pinpointhq.com/en/postings/9c718c34-7a59-414e-bdd7-6404ff6ccd92"
-  },
-  {
     "company": "Axle Energy",
     "title": "Software Engineer",
     "location": "London",
@@ -297,17 +286,6 @@
     "apply_url": "https://unisys.wd5.myworkdayjobs.com/external/job/Milton-Keynes-Buckinghamshire-United-Kingdom/Command-Centre-Support-Analyst--Entry-Level-_REQ577233"
   },
   {
-    "company": "Xeneta",
-    "title": "Senior Product Manager",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-23T22:25:10Z",
-    "apply_url": "https://xeneta.pinpointhq.com/en/postings/0feeffba-cf7d-4fc2-9b2a-162529ff0799"
-  },
-  {
     "company": "Experian",
     "title": "Product Manager",
     "location": "Nottingham, gb",
@@ -350,6 +328,17 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-23T16:19:47Z",
     "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
+  },
+  {
+    "company": "Cynergy Bank",
+    "title": "Contracts Analyst",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T15:25:26Z",
+    "apply_url": "https://careers.cynergybank.co.uk/jobs/8941638-contracts-analyst"
   },
   {
     "company": "Too Good To Go",
@@ -405,6 +394,39 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T09:33:51Z",
     "apply_url": "https://join.disneycareers.com/global/en/job/10166657"
+  },
+  {
+    "company": "Jisc",
+    "title": "Support and Onboarding Analyst",
+    "location": "GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T01:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-GB/jisc/CANDIDATEPORTAL/jobs/5256/apply"
+  },
+  {
+    "company": "eClerx",
+    "title": "KYC Analyst-Spanish Speaking",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85739"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Material Management Analyst",
+    "location": "Watford, Hertfordshire, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Watford-Hertfordshire-United-Kingdom/Material-Analyst-4_R84154-1"
   },
   {
     "company": "Vodafone",
@@ -1078,6 +1100,17 @@
     "apply_url": "https://apply.workable.com/j/1C8319D166/apply"
   },
   {
+    "company": "Lendscape",
+    "title": "Product Manager/Senior Product Manager",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-12T00:13:29Z",
+    "apply_url": "https://www.welcometothejungle.com/en/companies/krjnwA/jobs/product-manager-senior-product-manager_london_qjlkbfyw"
+  },
+  {
     "company": "hyperexponential",
     "title": "Product Designer",
     "location": "London, England, United Kingdom",
@@ -1351,17 +1384,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-03T00:27:38Z",
     "apply_url": "https://www.welcometothejungle.com/en/companies/5ijIzF/jobs/technical-lead-software-engineer_edinburgh_usw3gjzw"
-  },
-  {
-    "company": "Kroo Bank Ltd",
-    "title": "Junior Data Protection Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-30T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/E378300E5B/apply"
   },
   {
     "company": "Veremark",
@@ -1936,17 +1958,6 @@
     "apply_url": "https://apply.workable.com/j/C9B65680DF/apply"
   },
   {
-    "company": "Kroo Bank Ltd",
-    "title": "Operational Risk Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-17T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/47FA06D604/apply"
-  },
-  {
     "company": "Solve Intelligence",
     "title": "Data Engineer",
     "location": "London",
@@ -2156,6 +2167,17 @@
     "apply_url": "https://atyeti.bamboohr.com/careers/699"
   },
   {
+    "company": "Atyeti",
+    "title": "Sr Data Engineer",
+    "location": "London, Greater London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2025-09-18T00:00:00Z",
+    "apply_url": "https://atyeti.bamboohr.com/careers/695"
+  },
+  {
     "company": "Fortray Global Services Ltd",
     "title": "Data Analyst",
     "location": "London",
@@ -2176,27 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2022-02-22T15:30:18Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4021726101"
-  },
-  {
-    "company": "Autotrader",
-    "title": "Principal Software Engineer, Backend - Full or Part Time",
-    "location": "Manchester",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2022-02-22T15:27:29Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4021746101"
-  },
-  {
-    "company": "Arva AI",
-    "title": "Product UI Designer",
-    "location": "London, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": null,
-    "apply_url": "https://account.ycombinator.com/authenticate?continue=https%3A%2F%2Fwww.workatastartup.com%2Fapplication%3Fsignup_job_id%3D120312&defaults%5BsignUpActive%5D=true&defaults%5Bwaas_company%5D=29973"
   }
 ]
