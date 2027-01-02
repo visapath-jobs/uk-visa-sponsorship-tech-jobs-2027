@@ -1,5 +1,16 @@
 [
   {
+    "company": "Cwm Taf Morgannwg University Health Board",
+    "title": "Data Entry Officer",
+    "location": "GB",
+    "country": "GB",
+    "salary": "£26300",
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-29T16:22:17Z",
+    "apply_url": "https://beta.jobs.nhs.uk/candidate/jobadvert/H9110-26-00125"
+  },
+  {
     "company": "Axle Energy",
     "title": "Software Engineer",
     "location": "London",
@@ -88,6 +99,17 @@
     "apply_url": "https://jobs.ashbyhq.com/deducta/ddac6aaf-30fc-496d-aa15-ec797c496e26/application"
   },
   {
+    "company": "Online Filings",
+    "title": "Senior Software Engineer",
+    "location": "London, London, City of, United Kingdom",
+    "country": "GB",
+    "salary": "£50,000 - £65,000",
+    "visa_status": "stated_yes",
+    "workplace_type": "unknown",
+    "posted_at": "2026-02-12T00:00:00Z",
+    "apply_url": "https://onlinefilings.bamboohr.com/careers/24"
+  },
+  {
     "company": "Low Carbon Contracts Company",
     "title": "Service Analyst",
     "location": "Birmingham, England, United Kingdom",
@@ -97,50 +119,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-31T11:43:49Z",
     "apply_url": "https://careers.lowcarboncontracts.uk/en/postings/a95729f7-b59c-447e-b4d3-48f680d9a44e"
-  },
-  {
-    "company": "Hackajob Ltd",
-    "title": "Data Engineer",
-    "location": "South West London, London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566217?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Hackajob Ltd",
-    "title": "Data Scientist",
-    "location": "South West London, London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566221?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Hackajob Ltd",
-    "title": "Junior Data Engineer",
-    "location": "South West London, London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566202?utm_medium=api&utm_source=fdc573a8"
-  },
-  {
-    "company": "Hackajob Ltd",
-    "title": "Senior Business Analyst",
-    "location": "Glasgow, Scotland",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-29T15:04:52Z",
-    "apply_url": "https://www.adzuna.co.uk/jobs/details/6024566212?utm_medium=api&utm_source=fdc573a8"
   },
   {
     "company": "AnyVan",
@@ -275,6 +253,17 @@
     "apply_url": "https://jobs.dayforcehcm.com/en-GB/sdg/CANDIDATEPORTAL2/jobs/399/apply"
   },
   {
+    "company": "Clearwater Analytics",
+    "title": "Associate Software Development Engineer (September 2027 Start Date)",
+    "location": "Office - London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-24T00:00:00Z",
+    "apply_url": "https://clearwateranalytics.wd1.myworkdayjobs.com/clearwater_analytics_careers/job/Office---London/Associate-Software-Development-Engineer_R12353"
+  },
+  {
     "company": "Unisys",
     "title": "Command Centre Support Analyst (Entry Level)",
     "location": "Milton Keynes, Buckinghamshire, United Kingdom",
@@ -319,6 +308,17 @@
     "apply_url": "https://73strings.teamtailor.com/jobs/8942874-senior-grc-analyst"
   },
   {
+    "company": "Elexon",
+    "title": "Data Domain Lead",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T16:23:51Z",
+    "apply_url": "https://elexon.teamtailor.com/jobs/8942727-data-domain-lead"
+  },
+  {
     "company": "AJ Bell",
     "title": "Software Engineer",
     "location": "Manchester, England, gb",
@@ -330,6 +330,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000168782239-software-engineer?oga=true"
   },
   {
+    "company": "Elexon",
+    "title": "Data Domain Coordination Officer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T16:03:00Z",
+    "apply_url": "https://elexon.teamtailor.com/jobs/8942660-data-domain-coordination-officer"
+  },
+  {
     "company": "Cynergy Bank",
     "title": "Contracts Analyst",
     "location": "London, United Kingdom",
@@ -339,6 +350,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-23T15:25:26Z",
     "apply_url": "https://careers.cynergybank.co.uk/jobs/8941638-contracts-analyst"
+  },
+  {
+    "company": "Autotrader",
+    "title": "Data Scientist",
+    "location": "Manchester",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T14:45:57Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/5088122101"
   },
   {
     "company": "Too Good To Go",
@@ -385,6 +407,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/SibyllineLtd/744000168722181-embedded-psoc-analyst?oga=true"
   },
   {
+    "company": "Alloyed",
+    "title": "Senior Software Engineer",
+    "location": "Kidlington, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T10:28:10Z",
+    "apply_url": "https://careers.alloyed.com/jobs/8939665-senior-software-engineer"
+  },
+  {
     "company": "The Walt Disney Company",
     "title": "Finance Analyst",
     "location": "London, London, United Kingdom",
@@ -418,6 +451,28 @@
     "apply_url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85739"
   },
   {
+    "company": "eClerx",
+    "title": "KYC Quality Control Analyst - Spanish speaking",
+    "location": "London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://fa-ewji-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/85740"
+  },
+  {
+    "company": "Elekta",
+    "title": "Senior Software Engineer",
+    "location": "Crawley",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://elekta.wd3.myworkdayjobs.com/elekta_careers/job/Crawley/Engineering---Science----Senior-Software-Engineering_R2026-0517-13"
+  },
+  {
     "company": "Medtronic",
     "title": "Material Management Analyst",
     "location": "Watford, Hertfordshire, United Kingdom",
@@ -427,6 +482,50 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-23T00:00:00Z",
     "apply_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/Watford-Hertfordshire-United-Kingdom/Material-Analyst-4_R84154-1"
+  },
+  {
+    "company": "Medtronic",
+    "title": "Senior Software Engineer – C++ / Video Processing",
+    "location": "London, London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://medtronic.wd1.myworkdayjobs.com/medtroniccareers/job/London-London-United-Kingdom/Senior-Software-Engineer---C-----Video-Processing_R84130-2"
+  },
+  {
+    "company": "PayPal",
+    "title": "Senior Software Engineer, Scala – Ads Tech",
+    "location": "London, County London, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-23T00:00:00Z",
+    "apply_url": "https://paypal.wd1.myworkdayjobs.com/jobs/job/London-County-London-England-United-Kingdom/Sr-Software-Engineer_R0138325-1"
+  },
+  {
+    "company": "OrganOx",
+    "title": "Senior Engineer, Software Quality",
+    "location": "Oxford, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T23:38:29Z",
+    "apply_url": "https://apply.workable.com/j/35ED5EDB2A"
+  },
+  {
+    "company": "Asahi Glassplant UK Ltd",
+    "title": "Software Development Engineer in Test",
+    "location": "Royston, Hertfordshire, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T15:37:58Z",
+    "apply_url": "https://apply.workable.com/j/5EADE99725"
   },
   {
     "company": "Vodafone",
@@ -451,6 +550,28 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/physicsx/jobs/5079181101"
   },
   {
+    "company": "Bank of England",
+    "title": "Senior Assurance Analyst (Tech) (Rgn) in DIGITAL ASSURANCE & PRODUCTIVITY DIVISION",
+    "location": "Leeds, United Kingdom; London, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3137"
+  },
+  {
+    "company": "Cummins",
+    "title": "Senior Payroll Analyst - German Payroll",
+    "location": "United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443701"
+  },
+  {
     "company": "Harrods",
     "title": "Enterprise Service Principal Platform Engineer – Hybrid & Cloud",
     "location": "Hammersmith",
@@ -460,6 +581,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-22T00:00:00Z",
     "apply_url": "https://harrods.wd3.myworkdayjobs.com/Harrods_External1/job/Hammersmith/Enterprise-Services-Principal-Administrator--Cloud-_VAC-54547"
+  },
+  {
+    "company": "Microchip",
+    "title": "Graduate Embedded Software Engineer",
+    "location": "United Kingdom - Cambridge",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://microchiphr.wd5.myworkdayjobs.com/external/job/United-Kingdom---Cambridge/Graduate-Embedded-Software-Engineer_R5210-26"
   },
   {
     "company": "Nationwide Building Society",
@@ -658,6 +790,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-18T15:45:34Z",
     "apply_url": "https://jobs.smartrecruiters.com/CrownAgentsBank/744000167916364-client-manager-client-implementation-senior-analyst-?oga=true"
+  },
+  {
+    "company": "8th Light",
+    "title": "Principal Software Engineer (Hybrid)",
+    "location": "London, England, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T14:24:16Z",
+    "apply_url": "https://job-boards.greenhouse.io/8thlightrebuild/jobs/8238603003"
   },
   {
     "company": "8th Light",
@@ -1155,6 +1298,17 @@
     "apply_url": "https://job-boards.eu.greenhouse.io/lhvuk/jobs/5076218101"
   },
   {
+    "company": "Refeyn Ltd",
+    "title": "Senior Software Engineer",
+    "location": "Oxford",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-11T11:52:19Z",
+    "apply_url": "https://job-boards.eu.greenhouse.io/refeyn/jobs/5075925101"
+  },
+  {
     "company": "Infinite Lambda",
     "title": "Senior Data Product Owner (Business Analyst, Consulting, EMEA)",
     "location": "London, United Kingdom",
@@ -1650,6 +1804,17 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/risk-analyst_london"
   },
   {
+    "company": "Intropic",
+    "title": "Software Engineer",
+    "location": "London UK",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-11-02T14:30:08Z",
+    "apply_url": "https://jobs.lever.co/intropic/4649bd22-9d7b-4927-a367-d1a47985dc67/apply"
+  },
+  {
     "company": "Bazaarvoice",
     "title": "Senior Software Engineer (Backend) - C&C",
     "location": "Belfast",
@@ -1736,17 +1901,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-10-19T15:44:01Z",
     "apply_url": "https://job-boards.eu.greenhouse.io/prolificacademicltd/jobs/5015987101"
-  },
-  {
-    "company": "Archangel Autonomy",
-    "title": "Embedded Software Engineer (UAVs)",
-    "location": "Oxford, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-19T14:16:31Z",
-    "apply_url": "https://archangelautonomy.breezy.hr/p/57063ae4420501-embedded-software-engineer-uavs"
   },
   {
     "company": "Cloudflare",
@@ -1947,28 +2101,6 @@
     "apply_url": "https://jobs.ashbyhq.com/solveintelligence/7e42954a-cb4a-4aa4-a317-fb0a23ded383/application"
   },
   {
-    "company": "Archangel Autonomy",
-    "title": "Robotics Software Engineer (UAV)",
-    "location": "Oxford, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-14T14:03:52Z",
-    "apply_url": "https://archangelautonomy.breezy.hr/p/d72127dad1a401-robotics-software-engineer-uav"
-  },
-  {
-    "company": "Mutable Tactics",
-    "title": "Robotics Software Engineer",
-    "location": "Cambridge, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-09-10T10:22:29Z",
-    "apply_url": "https://mutable-tactics.breezy.hr/p/1d9eadba9156-robotics-software-engineer"
-  },
-  {
     "company": "Friend MTS",
     "title": "Applied AI Data Scientist",
     "location": "London, London, City of, United Kingdom",
@@ -1989,17 +2121,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-09-09T00:00:00Z",
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
-  },
-  {
-    "company": "Inforcer",
-    "title": "Software Engineer - C#",
-    "location": "Richmond",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-09-08T14:25:50Z",
-    "apply_url": "https://inforcer.teamtailor.com/jobs/8342710-software-engineer-c"
   },
   {
     "company": "Native Design",
@@ -2077,126 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2026-06-22T14:59:49Z",
     "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4707967005"
-  },
-  {
-    "company": "LEGO Digital Play",
-    "title": "Senior Backend Engineer",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-06-19T07:51:01Z",
-    "apply_url": "https://careers.legodigitalplay.com/jobs/7941208-senior-backend-engineer"
-  },
-  {
-    "company": "Diffractive Labs",
-    "title": "Research Engineer, Machine Learning",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-06-17T12:52:26Z",
-    "apply_url": "https://jobs.ashbyhq.com/DiffractiveLabs/f2cd4457-6f70-48f8-a747-dc2750fe46da/application"
-  },
-  {
-    "company": "Transdev",
-    "title": "V.I.E Data Analyst (M/F)",
-    "location": "Harrogate, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-03-19T00:00:00Z",
-    "apply_url": "https://transdev.csod.com/ux/ats/careersite/1/home/requisition/10957?c=transdev"
-  },
-  {
-    "company": "ZeroRISC",
-    "title": "Software Engineer (Cloud)",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-02-25T19:24:15Z",
-    "apply_url": "https://jobs.lever.co/zerorisc/ce57aa83-86bf-48d5-a64e-7eae0a81370e/apply"
-  },
-  {
-    "company": "Super Payments",
-    "title": "Senior Software Engineer (Backend)",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-02-25T10:05:49Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/superpayments/jobs/4775578101"
-  },
-  {
-    "company": "ZeroRISC",
-    "title": "Senior Software Engineer (Cloud)",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-02-24T18:33:14Z",
-    "apply_url": "https://jobs.lever.co/zerorisc/1a0faa47-f0ed-4a8b-b3d1-802956935d89/apply"
-  },
-  {
-    "company": "Plum Fintech",
-    "title": "Senior Backend Engineer",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-02-11T00:00:00Z",
-    "apply_url": "https://apply.workable.com/j/2159A84BF0/apply"
-  },
-  {
-    "company": "Atyeti",
-    "title": "Data Engineer",
-    "location": "London, Greater London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2025-10-08T00:00:00Z",
-    "apply_url": "https://atyeti.bamboohr.com/careers/699"
-  },
-  {
-    "company": "Atyeti",
-    "title": "Sr Data Engineer",
-    "location": "London, Greater London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2025-09-18T00:00:00Z",
-    "apply_url": "https://atyeti.bamboohr.com/careers/695"
-  },
-  {
-    "company": "Fortray Global Services Ltd",
-    "title": "Data Analyst",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2023-12-14T15:30:49Z",
-    "apply_url": "https://fortrayglobalservices.teamtailor.com/jobs/3451434-data-analyst"
-  },
-  {
-    "company": "Autotrader",
-    "title": "Senior Software Engineer, Backend - Full or Part Time",
-    "location": "Manchester",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2022-02-22T15:30:18Z",
-    "apply_url": "https://job-boards.eu.greenhouse.io/autotrader/jobs/4021726101"
   }
 ]
