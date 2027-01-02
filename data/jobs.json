@@ -572,17 +572,6 @@
     "apply_url": "https://fa-espx-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2443701"
   },
   {
-    "company": "Harrods",
-    "title": "Enterprise Service Principal Platform Engineer – Hybrid & Cloud",
-    "location": "Hammersmith",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-22T00:00:00Z",
-    "apply_url": "https://harrods.wd3.myworkdayjobs.com/Harrods_External1/job/Hammersmith/Enterprise-Services-Principal-Administrator--Cloud-_VAC-54547"
-  },
-  {
     "company": "Microchip",
     "title": "Graduate Embedded Software Engineer",
     "location": "United Kingdom - Cambridge",
@@ -627,6 +616,17 @@
     "apply_url": "https://apply.workable.com/j/CEC44F78AE/apply"
   },
   {
+    "company": "University of Edinburgh",
+    "title": "Software Engineer",
+    "location": "United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "hybrid",
+    "posted_at": "2026-12-22T00:00:00Z",
+    "apply_url": "https://elxw.fa.em3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/14596"
+  },
+  {
     "company": "Quantexa",
     "title": "Senior Digital Product Designer",
     "location": "London",
@@ -660,6 +660,28 @@
     "apply_url": "https://apply.workable.com/j/5F201DCE74"
   },
   {
+    "company": "KOPE AI Ltd",
+    "title": "Software Engineer - Computational",
+    "location": "GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-21T10:46:40Z",
+    "apply_url": "https://apply.workable.com/j/B8C9A1F0A9"
+  },
+  {
+    "company": "KOPE AI Ltd",
+    "title": "Lead Software Engineer",
+    "location": "GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "remote",
+    "posted_at": "2026-12-21T10:35:23Z",
+    "apply_url": "https://apply.workable.com/j/EB08F58718"
+  },
+  {
     "company": "Portsmouth Hospitals University NHS Trust",
     "title": "Service Desk Analyst",
     "location": "Portsmouth, England, gb",
@@ -671,6 +693,17 @@
     "apply_url": "https://jobs.smartrecruiters.com/PortsmouthHospitalsUniversityNHSTrust/744000168197004-service-desk-analyst?oga=true"
   },
   {
+    "company": "CACI Ltd",
+    "title": "Senior Software Engineer (National Security)",
+    "location": "Bristol, England, GB; Cheltenham, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T01:00:00Z",
+    "apply_url": "https://jobs.dayforcehcm.com/en-GB/caciltd/CANDIDATEPORTAL/jobs/3331/apply"
+  },
+  {
     "company": "KnowledgeBrief",
     "title": "UX Designer",
     "location": "Exeter, Devon, United Kingdom",
@@ -680,6 +713,39 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-21T00:00:00Z",
     "apply_url": "https://knowledgebrief.bamboohr.com/careers/331"
+  },
+  {
+    "company": "Leonardo UK",
+    "title": "Lead Software Engineer",
+    "location": "Edinburgh, Midlothian, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0036486"
+  },
+  {
+    "company": "Leonardo UK",
+    "title": "Senior C++ Software Engineer",
+    "location": "Edinburgh, Midlothian, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0034009"
+  },
+  {
+    "company": "Leonardo UK",
+    "title": "Software Engineer",
+    "location": "Newcastle upon Tyne, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-21T00:00:00Z",
+    "apply_url": "https://careers.uk.leonardo.com/gb/en/job/R0036527"
   },
   {
     "company": "Methods Business and Digital Technology",
@@ -737,17 +803,6 @@
     "apply_url": "https://mgpru.wd3.myworkdayjobs.com/mandgprudential/job/Stirling/Senior-Risk-Analyst---Enterprise-Risk-Reporting---ICARA--12-month-FTC-_R21085"
   },
   {
-    "company": "Quantinuum",
-    "title": "Backend engineer - Web team - 1204",
-    "location": "UK Cambridge",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-12-18T20:11:23Z",
-    "apply_url": "https://jobs.eu.lever.co/quantinuum/7048893c-bbc4-4a79-a718-ebdb62b805c5/apply"
-  },
-  {
     "company": "Native Design",
     "title": "UX/UI Designer (Graduate)",
     "location": "London",
@@ -768,17 +823,6 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-18T16:44:41Z",
     "apply_url": "https://job-boards.greenhouse.io/thebrattlegroup/jobs/4765611005"
-  },
-  {
-    "company": "SeedLegals",
-    "title": "Backend Engineer",
-    "location": "London, England, GB",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-18T16:39:27Z",
-    "apply_url": "https://apply.workable.com/j/252D80F8AF"
   },
   {
     "company": "Crown Agents Bank",
@@ -869,6 +913,17 @@
     "apply_url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3150"
   },
   {
+    "company": "Dyson",
+    "title": "Associate Principal Power Electronics Software Engineer",
+    "location": "United Kingdom - Malmesbury Office",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-18T00:00:00Z",
+    "apply_url": "https://dyson.wd3.myworkdayjobs.com/dyson_careers/job/United-Kingdom---Malmesbury-Office/Associate-Principal-Embedded-Software-Engineer_JR37723"
+  },
+  {
     "company": "Royal Bank of Canada",
     "title": "Manager, Product Control, Capital Markets (London)",
     "location": "London, United Kingdom",
@@ -900,6 +955,17 @@
     "workplace_type": "onsite",
     "posted_at": "2026-12-17T18:27:55Z",
     "apply_url": "https://vodafone.eightfold.ai/careers/job/563018698490897"
+  },
+  {
+    "company": "Microsoft",
+    "title": "Senior Software Engineer - FDE Security",
+    "location": "London, England, GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-17T17:23:42Z",
+    "apply_url": "https://microsoft.eightfold.ai/careers/job/1970393557138190"
   },
   {
     "company": "Nesta",
@@ -955,6 +1021,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-12-17T09:04:01Z",
     "apply_url": "https://harperjames.teamtailor.com/jobs/8900798-senior-product-manager"
+  },
+  {
+    "company": "Autodesk",
+    "title": "Principal Software Engineer",
+    "location": "GB",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-17T00:00:00Z",
+    "apply_url": "https://autodesk.eightfold.ai/careers/job/1443155100232"
   },
   {
     "company": "Royal Bank of Canada",
@@ -1045,6 +1122,17 @@
     "apply_url": "https://eoff.fa.em1.ukg.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/3121"
   },
   {
+    "company": "Pfizer",
+    "title": "Principal Software Engineer",
+    "location": "United Kingdom - Walton Oaks | United Kingdom - Sandwich",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-16T00:00:00Z",
+    "apply_url": "https://pfizer.wd1.myworkdayjobs.com/pfizercareers/job/United-Kingdom---Walton-Oaks/Principal-Software-Engineer_4969526-1"
+  },
+  {
     "company": "PZ Cussons",
     "title": "Senior Product Marketing Manager - 12 Fixed Term Contact",
     "location": "Manchester",
@@ -1098,17 +1186,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-12-15T06:05:50Z",
     "apply_url": "https://apply.workable.com/j/1B08F71ECC"
-  },
-  {
-    "company": "Booking.com",
-    "title": "Senior Backend Software Engineer",
-    "location": "Manchester, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-15T00:07:33Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/ZB4iFN/jobs/senior-backend-software-engineer_manchester_l4cb6l2e"
   },
   {
     "company": "England & Wales Cricket Board",
@@ -1353,6 +1430,17 @@
     "apply_url": "https://www.infosum.com/company/careers?gh_jid=8970348002#OPEN"
   },
   {
+    "company": "FanDuel",
+    "title": "Software Engineer",
+    "location": "Edinburgh, Scotland, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-10T10:19:18Z",
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8468964"
+  },
+  {
     "company": "Kwalee",
     "title": "Associate Product Marketing Manager",
     "location": "Leamington Spa, England",
@@ -1395,17 +1483,6 @@
     "workplace_type": "hybrid",
     "posted_at": "2026-12-09T15:33:46Z",
     "apply_url": "https://jobs.smartrecruiters.com/Experian/744000166257520-software-engineer-net?oga=true"
-  },
-  {
-    "company": "Kingfisher",
-    "title": "Cloud Directory Platform Engineer",
-    "location": "UK-London-London | UK-Southampton",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-12-09T05:00:00Z",
-    "apply_url": "https://careers-kingfisher2.icims.com/jobs/169502/cloud-directory-platform-engineer/job?in_iframe=1"
   },
   {
     "company": "Clearwater Analytics",
@@ -1529,6 +1606,28 @@
     "apply_url": "https://www.welcometothejungle.com/en/companies/5ijIzF/jobs/technical-lead-software-engineer_edinburgh_usw3gjzw"
   },
   {
+    "company": "FanDuel",
+    "title": "Senior Software Engineer, Front-End",
+    "location": "Edinburgh, Scotland, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-12-02T10:56:06Z",
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8406605"
+  },
+  {
+    "company": "Quantcast",
+    "title": "Software Engineer",
+    "location": "London",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "onsite",
+    "posted_at": "2026-12-02T09:59:52Z",
+    "apply_url": "https://jobs.ashbyhq.com/quantcast/9dff7e55-ebac-4af5-a57c-e3c9892fc5ee/application"
+  },
+  {
     "company": "Veremark",
     "title": "Data Analyst (Platform Migration)",
     "location": "London, United Kingdom",
@@ -1571,6 +1670,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-27T00:00:00Z",
     "apply_url": "https://oxfordbiotherapeutics.bamboohr.com/careers/93"
+  },
+  {
+    "company": "Ripple",
+    "title": "Senior Software Engineer",
+    "location": "London, UK",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-26T12:54:22Z",
+    "apply_url": "https://ripple.com/careers/all-jobs/job/8405850?gh_jid=8405850"
   },
   {
     "company": "Healthtech-1",
@@ -1628,26 +1738,15 @@
     "apply_url": "https://jobs.smartrecruiters.com/AJBell1/744000163271269-senior-software-engineer?oga=true"
   },
   {
-    "company": "Plentific",
-    "title": "Senior Backend Engineer",
-    "location": "London, United Kingdom",
+    "company": "InfoSum",
+    "title": "Golang Software Engineer",
+    "location": "Basingstoke",
     "country": "GB",
     "salary": null,
     "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-20T16:39:53Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/MvWwGk/jobs/senior-backend-engineer_london_e4eorzyd"
-  },
-  {
-    "company": "Plentific",
-    "title": "Senior Backend Engineer - Remote",
-    "location": "United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "remote",
-    "posted_at": "2026-11-20T16:39:53Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/MvWwGk/jobs/senior-backend-engineer-remote_gb_aj7v5f5o"
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-23T08:45:53Z",
+    "apply_url": "https://www.infosum.com/company/careers?gh_jid=8958244002#OPEN"
   },
   {
     "company": "BlueOptima",
@@ -1681,6 +1780,17 @@
     "workplace_type": "unknown",
     "posted_at": "2026-11-20T00:00:00Z",
     "apply_url": "https://kubusgroupltd.bamboohr.com/careers/114"
+  },
+  {
+    "company": "FanDuel",
+    "title": "Senior Staff Software Engineer",
+    "location": "Edinburgh, Scotland, United Kingdom",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-11-19T14:53:30Z",
+    "apply_url": "https://www.fanduel.careers/open-positions?gh_jid=8402152"
   },
   {
     "company": "Tokio Marine Kiln Insurance Services Limited",
@@ -1758,17 +1868,6 @@
     "workplace_type": "remote",
     "posted_at": "2026-11-12T10:39:06Z",
     "apply_url": "https://jobs.lever.co/massive-rocket/6c13223b-504b-463f-b573-100ee3ccbeb1/apply"
-  },
-  {
-    "company": "Thatcham Research",
-    "title": "Senior Cloud Platform Engineer",
-    "location": "Thatcham, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-11-06T13:48:59Z",
-    "apply_url": "https://careers.thatcham.org/jobs/8681387-senior-cloud-platform-engineer"
   },
   {
     "company": "Quantinuum",
@@ -1936,50 +2035,6 @@
     "apply_url": "https://jobs.ashbyhq.com/marshmallow/c316bf98-6f62-43be-914b-b96f486e08ce/application"
   },
   {
-    "company": "Wheely",
-    "title": "Backend Engineer",
-    "location": "London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-08T14:47:58Z",
-    "apply_url": "https://boards.greenhouse.io/wheely/jobs/8016826003?gh_jid=8016826003"
-  },
-  {
-    "company": "Wheely",
-    "title": "Backend Engineer (Mid/Senior), Marketplace",
-    "location": "London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-08T14:40:48Z",
-    "apply_url": "https://boards.greenhouse.io/wheely/jobs/8016820003?gh_jid=8016820003"
-  },
-  {
-    "company": "Wheely",
-    "title": "Backend Engineer (Mid/Senior), Maps",
-    "location": "London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-08T14:35:53Z",
-    "apply_url": "https://boards.greenhouse.io/wheely/jobs/8016813003?gh_jid=8016813003"
-  },
-  {
-    "company": "Liberis Ltd",
-    "title": "Senior Cloud Platform Engineer",
-    "location": "London, England, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-10-07T00:20:00Z",
-    "apply_url": "https://www.welcometothejungle.com/en/companies/jVcMpo/jobs/senior-cloud-platform-engineer_london_LL_DP6NWqN"
-  },
-  {
     "company": "Equals Group PLC",
     "title": "Senior Product Designer",
     "location": "London, London, City of, United Kingdom",
@@ -2123,6 +2178,17 @@
     "apply_url": "https://friendmts.bamboohr.com/careers/94"
   },
   {
+    "company": "Inforcer",
+    "title": "Software Engineer - C#",
+    "location": "Richmond",
+    "country": "GB",
+    "salary": null,
+    "visa_status": "registry_employer",
+    "workplace_type": "unknown",
+    "posted_at": "2026-09-08T14:25:50Z",
+    "apply_url": "https://inforcer.teamtailor.com/jobs/8342710-software-engineer-c"
+  },
+  {
     "company": "Native Design",
     "title": "Senior UX Designer",
     "location": "London",
@@ -2132,71 +2198,5 @@
     "workplace_type": "unknown",
     "posted_at": "2026-08-20T16:43:30Z",
     "apply_url": "https://native-design.jobs.personio.com/job/2762518"
-  },
-  {
-    "company": "LEGO Digital Play",
-    "title": "Lead UX Designer - Publishing Platform",
-    "location": "London, United Kingdom",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-08-17T13:54:53Z",
-    "apply_url": "https://careers.legodigitalplay.com/jobs/8230519-lead-ux-designer-publishing-platform"
-  },
-  {
-    "company": "Intropic",
-    "title": "Backend Engineer",
-    "location": "London UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-08-13T16:07:03Z",
-    "apply_url": "https://jobs.lever.co/intropic/af295683-c7fb-4ab1-938d-43b18771a65e/apply"
-  },
-  {
-    "company": "Turner & Townsend",
-    "title": "Risk Analyst",
-    "location": "Edinburgh, United Kingdom, gb",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-07-30T11:10:29Z",
-    "apply_url": "https://jobs.smartrecruiters.com/TurnerTownsend/744000140659407-risk-analyst?oga=true"
-  },
-  {
-    "company": "Neara",
-    "title": "Staff Machine Learning Engineer (Platform), Australia-based, Full Relocation Provided",
-    "location": "London; France; Hong Kong; Singapore",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "stated_yes",
-    "workplace_type": "hybrid",
-    "posted_at": "2026-07-14T05:16:50Z",
-    "apply_url": "https://jobs.ashbyhq.com/neara/f4a27471-b8c0-4331-ae01-aba5caab1703/application"
-  },
-  {
-    "company": "Datatonic",
-    "title": "Senior DevOps / Platform Engineer (Google Cloud)",
-    "location": "London",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "onsite",
-    "posted_at": "2026-07-03T11:04:48Z",
-    "apply_url": "https://jobs.ashbyhq.com/datatonic/1165b8a0-deca-400b-84ff-b4ebb241663b/application"
-  },
-  {
-    "company": "Ensono",
-    "title": "Cloud Platform Engineer (AWS)",
-    "location": "London, UK",
-    "country": "GB",
-    "salary": null,
-    "visa_status": "registry_employer",
-    "workplace_type": "unknown",
-    "posted_at": "2026-06-22T14:59:49Z",
-    "apply_url": "https://ensono.com/company/careers/jobs-board/?gh_jid=4707967005"
   }
 ]
